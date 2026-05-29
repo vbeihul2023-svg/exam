@@ -1,0 +1,18 @@
+# Environment
+.env
+.env.*
+
+# Pipenv / virtualenv
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# ADK cache
+.adk/
+__pycache__/
+
+# IDE
+.vscode/
+.idea/
+*.swp
